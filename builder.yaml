@@ -3,4 +3,5 @@ components:
     role: static
     platform: nodejs
     platformVersion: "24"
+    build: npm ci && npm run build
     output: dist
